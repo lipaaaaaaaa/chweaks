@@ -23,7 +23,6 @@ public class MouseHandlerMixin {
 			return;
 		}
 
-		// alt wheel bind wins so its action does not also change the hotbar slot
 		if (AlternateBindings.onScroll(this.minecraft, yoffset)) {
 			ci.cancel();
 			return;
