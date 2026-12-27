@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "chweaks",
+	"version": "${version}",
+	"name": "Chweaks",
+	"description": "Small client tweaks. Extra alternate key binds fullbright always sprint and hotbar scroll lock.",
+	"authors": [
+		"chweaks"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.chweaks.Chweaks"
+		]
+	},
+	"mixins": [
+		{
+			"config": "chweaks.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

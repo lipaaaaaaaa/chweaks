@@ -1,0 +1,19 @@
+{
+	"chweaks.title": "Chweaks",
+	"chweaks.options.features": "Features",
+	"chweaks.options.binds": "Binds",
+	"chweaks.option.fullbright": "Fullbright",
+	"chweaks.option.always_sprint": "Always Sprint",
+	"chweaks.option.block_hotbar_scroll": "Block Hotbar Scroll",
+	"chweaks.option.alternate_bindings": "Alternate Binds",
+	"chweaks.options.open_alternate": "Edit Alternate Binds...",
+	"chweaks.binds.title": "Alternate Binds",
+	"chweaks.binds.entry": "%s -> %s",
+	"chweaks.binds.none": "None",
+	"chweaks.binds.listening": "%s -> press a key",
+	"chweaks.binds.wheel_up": "Wheel Up",
+	"chweaks.binds.wheel_down": "Wheel Down",
+	"chweaks.binds.wheel_both": "Wheel Both",
+	"chweaks.binds.clear": "Clear",
+	"chweaks.binds.cancel": "Cancel"
+}
